@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Database file
+finance.db
+
+# Logs and plots
+logs/
+static/plot.png
+
+# OS junk
+.DS_Store
+Thumbs.db

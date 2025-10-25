@@ -1,0 +1,23 @@
+{% extends "layout.html" %}
+
+{% block title %}Dashboard{% endblock %}
+
+{% block content %}
+<div class="container mt-4">
+    <div class="row">
+        <div class="col-md-12 text-center mb-4">
+            <h2>Welcome, {{ user.username }}!</h2>
+            <p class="text-muted">Use the menu to add or view your transactions.</p>
+        </div>
+    </div>
+
+    <div class="row justify-content-center">
+        <div class="col-md-4 mb-3">
+            <a href="{{ url_for('add') }}" class="btn btn-success btn-lg w-100 shadow">Add Transaction</a>
+        </div>
+        <div class="col-md-4 mb-3">
+            <a href="{{ url_for('view') }}" class="btn btn-primary btn-lg w-100 shadow">View Transactions</a>
+        </div>
+    </div>
+</div>
+{% endblock %}
